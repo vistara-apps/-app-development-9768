@@ -4,29 +4,21 @@
 
 @layer base {
   body {
-    font-family: 'Inter', system-ui, sans-serif;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    min-height: 100vh;
+    @apply bg-gradient-to-br from-slate-50 to-blue-50 text-text;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
   }
 }
 
 @layer components {
   .gradient-text {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
+    @apply bg-gradient-to-r from-accent to-violet-600 bg-clip-text text-transparent;
   }
   
-  .ai-card {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(10px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+  .glass-card {
+    @apply bg-surface/80 backdrop-blur-sm border border-slate-200/50;
   }
   
-  .glassmorphism {
-    background: rgba(255, 255, 255, 0.15);
-    backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+  .data-viz-gradient {
+    background: linear-gradient(135deg, hsl(250, 60%, 50%) 0%, hsl(280, 60%, 60%) 100%);
   }
 }
